@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ферма у Светланы</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar bg-body-tertiary">
+        <div class="container-fluid">
+            <!-- Бургер -->
+            <button class="navbar-toggler me-4" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#sidebarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand me-auto" href="#">
+                <h4 class="me=0">Ферма у Светланы</h4>
+            </a>
+        </div>
+    </nav>
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <!-- Меню слева - ВДОЛЬ ВСЕЙ СТРАНИЦЫ -->
+            <div class="bg-light collapse-horizontal col-auto" id="sidebarMenu">
+                <div class="p-0" style="width: 250px;"> <!-- p-0 убирает отступы -->
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action bg-light py-3">Главная</a>
+                        <a href="pages/menu.html" class="list-group-item list-group-item-action bg-light py-3">Каталог</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Контент справа - ВСЯ ОСТАЛЬНАЯ ШИРИНА -->
+            <div class="col p-0">
+                <!-- Герой секция -->
+                <div class="position-relative" style="height: 100vh;">
+                    <div class="position-absolute top-0 start-0 w-100 h-100">
+                        <img src="src/Фон.png" class="w-100 h-100 object-fit-cover" alt="Фон">
+                    </div>
+                    <div class="position-relative d-flex align-items-center justify-content-center h-100">
+                        <div class="text-center text-white">
+                            <h1 class="display-4 fw-bold">Узнайте, что-то новое</h1>
+                            <p class="fs-4 fw-bold">И закажите это онлайн.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Весь остальной контент -->
+                <!-- После герой-секции с картинкой и до карточек с пиццей -->
+                 <div class="container my-5">
+                    <!-- Заголовок секции -->
+                    <div class="text-center mb-5">
+                        <h2 class="display-6 fw-bold">Фермерские продукты с 2000 года</h2>
+                        <p class="lead text-muted">Выращиваем с любовью</p>
+                    </div>
+
+                    <!--Преимущества в три колонки -->
+                    <div class="row g-4 mb-5">
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 bg-light text-center p-4">
+                                <div class="display-1 mb-3"></div>
+                                <img src="src/капуста.png"img>
+                                <h4>Свежие продукты</h4>
+                                <p class="text-muted">Качественно и без ГМО</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 border-0 bg-light text-center p-4">
+                                <div class="display-1 mb-3"></div>
+                                <img src="src/Пшеца.png"img>
+                                <h4>Свои фермы</h4>
+                                <p class="text-muted">Лучшее качество</p>
+                            </div>
+                        </div>
+                         <div class="col-md-4">
+                            <div class="card h-100 border-0 bg-light text-center p-4">
+                                <div class="display-1 mb-3"></div>
+                                <img src="src/Груз 200.png"img>
+                                <h4>Бесплатная доставка</h4>
+                                <p class="text-muted">При заказе от 500 рублей - привезем за 20 минут</p>
+                            </div>
+                        </div>
+                    </div> 
+
+                    <!-- История создания -->
+                    <div class="row align-items-center mb-5">
+                        <div class="col-md-6">
+                            <img src="" class="img-fluid rounded-4 shadow" alt="">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 class="mb-4">Ешьте и радуйтесь жизнью.</h3>
+                            <p class="fs-5"> в 2000 году мы открыли маленькую ферму на окраине города. Секрет был прост: <span class="fw-bold text-primary">только качественные продукты.</span></p>
+                            <p class="fs-5">Сегодня у нас 20 ферм по всей стране, но мы все так же сами собираем урожай в ручную.</p>
+                            <div class="mt-4">
+                                <span class="badge bg-success fs-6 p-3 me-2">26 лет опыта</span>
+                                <span class="badge bg-warning text-dark fs-6 p-3">100 000+ довольных клиентов</span>
+                            </div>
+                        </div>
+                    </div>
+                 </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+</body>
+</html>
+
